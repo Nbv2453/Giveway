@@ -6,5 +6,12 @@ pluginManagement {
     }
 }
 
-// Fabric Loom benoetigt eigene Projekt-Repositories.
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_PROJECT)
+    repositories {
+        mavenCentral()
+        maven { url = 'https://maven.fabricmc.net/' }
+    }
+}
+
 rootProject.name = 'TwitchGiveaway'
